@@ -1,0 +1,6 @@
+PASS  rho = -1/2: equations (13) and (14, corrected) equal the income shares of (12)
+PASS  rho = -1: equations (13) and (14, corrected) equal the income shares of (12)
+PASS  rho = -2: equations (13) and (14, corrected) equal the income shares of (12)
+PASS  rho = -3: equations (13) and (14, corrected) equal the income shares of (12)
+K/Y on the balanced path: s/(d + g)
+PASS  limit of (13) as beta goes to one: (A s / (g + d))^rho

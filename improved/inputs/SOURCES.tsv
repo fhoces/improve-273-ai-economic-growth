@@ -1,0 +1,5 @@
+document	address	date read	sha256	used for
+Chapter 9 of The Economics of Artificial Intelligence (2019), pp. 237-282	https://doi.org/10.7208/chicago/9780226613475.003.0009	2026-12-22	5e0a2663c225a1ae23b1d5db441b1a8035ae564f3c813f6832e51f753832e7fa	the equations, read on the rendered pages 242 to 246
+Authors' copy of the chapter, with their corrections	https://web.stanford.edu/~chadj/AJJ-AIandGrowth.pdf	2026-12-22 (copy saved 2026-11-17)	2f93fe1bb2f5e5f44ef715a1dac82e4b4694609c6759a811e57ac650d1dba063	corrections to equations 5 and 14
+Working paper, version 1.0 (2017)	authors' papers page, https://web.stanford.edu/~chadj/papers.html	2026-12-22 (copy saved 2026-11-17)	30c08b44a9eaa6809e556b70431098b1ab1c2f34f0e8d784b64ac61fcdec95f9	the limit formula in the note to Figure 1, p. 12
+Authors' slides (file dated 2 March 2023)	https://web.stanford.edu/~chadj/slides-ai.pdf	2026-12-22	cf5e1f5f34426265cd2722a6b823e15af7503d402d4d8178b364132e35068825	the model without A (p. 11), the limit (p. 16); no parameter values printed

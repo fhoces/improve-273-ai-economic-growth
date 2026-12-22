@@ -1,0 +1,10 @@
+change,capital_share_year_100,capital_share_year_500,capital_share_year_2000,printed_formula
+main set,0.1410,0.3585,0.3600,0.3600
+K in year 0 = 0.01,0.1410,0.3585,0.3600,0.3600
+K in year 0 = 1,0.1410,0.3585,0.3600,0.3600
+K in year 0 = 2 (steady state with no automation),0.1410,0.3585,0.3600,0.3600
+"rho = -1, s = 0.15, delta = 0.03, theta = 0.01",0.1298,0.3282,0.3333,0.3333
+"rho = -1, s = 0.20, delta = 0.05, theta = 0.01",0.1364,0.3449,0.3500,0.3500
+"rho = -1, s = 0.30, delta = 0.08, theta = 0.01",0.1308,0.3286,0.3333,0.3333
+"annual steps, C growing 2 percent a year (theta 0.013115, C grows 2.00 percent)",0.1390,0.3584,0.3600,0.3600
+"annual steps, automation rate of the main set (theta 0.013333, C grows 2.03 percent)",0.1431,0.3606,0.3620,0.3620

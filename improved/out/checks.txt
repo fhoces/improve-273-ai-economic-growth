@@ -1,0 +1,15 @@
+PASS  (a) the two shares add up to one, every year: largest gap 4.4e-16
+      with equation (14) as printed (beta, not 1 - beta) the sum in year 100 is 18.87
+PASS  (b) ratio of the shares equals equation (15), every year: largest relative gap 1.2e-13
+PASS  (c) capital share zero in year 0, fraction automated above 0.99 in year 500: 0.0000 and 0.9987
+PASS  (d) growth of Y, average of years 400 to 500, is 2.00 percent at two decimals: 1.9968
+MISS  (d, read year by year) growth of Y is 2.00 at two decimals in every year from 400 to 500: 1.9943 in year 400, 1.9985 in year 500; 2.00 from year 411
+PASS  (added) growth formula against differences of log Y: largest gap 2.7e-04 percentage points
+PASS  (e) capital share in year 500 within 1 percent of the limit formula: 0.3585 against 0.3600, -0.41 percent
+PASS  (added by the second check) the run tells the two typeset forms of the limit apart: (s / (gY + delta))^rho gives 0.3600, the chapter's s / gY + delta read as typed gives 0.0098, the run gives 0.3600 in year 2000
+PASS  (e) closer in year 2000: 0.360000, relative gap 2.3e-10
+PASS  (f) half the time step moves the share in year 500 by less than 0.1 percent: 8.0e-14
+PASS  (added) second implementation, in logs with scipy, every year: largest gap 8.7e-11
+PASS  (added) C grows 2 percent a year, as printed: 2.0000
+PASS  (added) condition of footnote 7, K/beta above L/(1-beta), every year from 1: smallest ratio 4.11
+PASS  (added) the capital share rises every year and stays below one: largest value 0.3585
