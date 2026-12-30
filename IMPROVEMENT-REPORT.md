@@ -110,3 +110,7 @@ It takes a few seconds.
 - The authors published no code or data, so there are no original materials to point to but the chapter.
 - improved/ (the files of this work): `README.md`; `MODEL.md`, the equations and the derivation; `run_all.sh`; `code/`, the scripts;
   `out/`, the results, the checks and the choices; `inputs/SOURCES.tsv`, the documents read.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change.
