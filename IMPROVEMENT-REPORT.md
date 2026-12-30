@@ -5,8 +5,8 @@
 | Study | Artificial Intelligence and Economic Growth |
 | Authors | Philippe Aghion, Benjamin F. Jones and Charles I. Jones, 2019 |
 | Version used | Chapter 9 of The Economics of Artificial Intelligence: An Agenda (University of Chicago Press), pp. 237-282, https://doi.org/10.7208/chicago/9780226613475.003.0009, with the authors' own corrections, https://web.stanford.edu/~chadj/AJJ-AIandGrowth.pdf |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code exists and runs; marks "our code", "parameter values chosen by us" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code exists and runs; marks "our code", "parameter values chosen by us" |
 | Date | 22 December 2026 |
 | Done by | Claude Fable 5.2 (plan) and Claude Opus 5.6 (code, checks and a second check by a separate agent), under the census project's improvement protocol |
 | Cost | 3.59 dollars at API list prices: 1.97 for the code and its checks and 1.62 for the second check, both of 22 December |
